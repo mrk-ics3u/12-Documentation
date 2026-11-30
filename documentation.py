@@ -31,9 +31,7 @@ def late_calculator(grade, lates=0):
     '''
     Calculates the reduced grade of a student depending on number of lates.
 
-    First checks that both parameters are integers, then that grade is between
-    0 and 100 and lates is zero or more. If the parameters are valid, deducts 5%
-    per late and returns the final grade.
+    First checks that both parameters are integers, then that grade is between 0 and 100 and lates is zero or more. If the parameters are valid, deducts 5% per late and returns the final grade.
 
     Parameters
     ----------
@@ -68,14 +66,12 @@ def late_calculator(grade, lates=0):
     return grade
 
 
-# --- Readable code -----------------------------------------------------------
 # given the speed of a car in km/h, calculate the rotational velocity
 speed_of_car = 5
 rotational_velocity = speed_of_car ** 5 + seidelonian_constant()
 print(str(rotational_velocity))
 
 
-# --- Using the documented function -------------------------------------------
 # Calculating Billy's grade depending on how many lates he has
 print("You have a student named Billy in your class, his grade is currently 90%")
 try:

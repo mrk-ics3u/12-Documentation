@@ -157,10 +157,8 @@ def late_calculator(grade, lates=0):
 ## Assessment
 
 Your header, comments and function documentation will be assessed in your next
-assignment. Docstrings will not be on the next test, but they will be on the
-final exam. You will never have to memorize the format or type it out from
-scratch, but given an example or template you may have to correct it, explain
-sections, or fill in or change fields.
+assignment. You will also find this on the final exam, but you will never have to memorize the format or type it out from
+scratch -  an example or template will be given and you may have to correct it, explain sections, or fill in or change fields.
 
 ## Lab
 
